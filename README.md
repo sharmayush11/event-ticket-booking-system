@@ -239,38 +239,6 @@ npm test
 
 The tests cover authentication, authorization, event management, booking operations, booking cancellation and seat management.
 
-## Screenshots
-
-Project screenshots are available in the `screenshots/` directory.
-
-### Login and Registration
-
-![Login Page](screenshots/01-login.png)
-
-### Upcoming Events
-
-![Upcoming Events](screenshots/02-events.png)
-
-### Admin Dashboard
-
-![Admin Dashboard](screenshots/03-admin-dashboard.png)
-
-### Event Management
-
-![Event Management](screenshots/04-event-management.png)
-
-### Ticket Booking
-
-![Ticket Booking](screenshots/05-booking.png)
-
-### My Bookings
-
-![My Bookings](screenshots/06-my-bookings.png)
-
-### Deployed Website
-
-![Live Website](screenshots/08-live-website.png)
-
 ## AI Usage
 
 AI tools were used during development for assistance with:
