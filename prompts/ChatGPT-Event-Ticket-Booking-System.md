@@ -4901,4 +4901,4 @@ i want to copy the whole convorsation we had from the starting to end point im g
 Original user message
 
 
-i tried to export the history but its taking too much time to exort history im adding the screenshot regard this
+i tried to export the history but its taking too much time to exort history im adding the screenshot regard this : 
